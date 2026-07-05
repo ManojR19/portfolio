@@ -26,14 +26,14 @@ const Navbar = () => {
       <NavbarContainer>
         {/* Logo */}
         <NavLogo to="/">
-          <a
-            style={{
-              display: "flex",
-              alignItems: "center",
-              textDecoration: "none",
-              cursor: "pointer",
-            }}
-          >
+         <div
+  style={{
+    display: "flex",
+    alignItems: "center",
+    textDecoration: "none",
+    cursor: "pointer",
+  }}
+>
             <span
               style={{
                 color: "#8245EC",
@@ -61,7 +61,7 @@ const Navbar = () => {
             >
               {">"}
             </span>
-          </a>
+          </div>
         </NavLogo>
 
         {/* Mobile Menu Icon */}
